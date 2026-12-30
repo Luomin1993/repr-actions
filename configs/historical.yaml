@@ -1,0 +1,11 @@
+# Deliberately unequal historical budgets; never present as a fair comparison.
+# Per-method episode budgets and time limits are resolved in profile_for_method.
+profile: historical
+seeds: [42, 43, 44]
+methods: [agrp, q_learning, dqn, mcpg]
+training:
+  warmup_steps: 1000
+  evaluation_interval: 10000
+evaluation:
+  episodes: 200
+  scenario_seed: 2000042

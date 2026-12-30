@@ -1,0 +1,23 @@
+# Phase 1: reconstructed environment; these are not recovered historical constants.
+width: 7
+height: 6
+max_steps: 150
+# null = full rectangular grid; otherwise list undirected adjacent endpoint pairs.
+edges: null
+traffic_lights:
+  enabled: true
+  green_duration: 3
+  period: 6
+  random_offset: true
+traffic_flow:
+  enter_probability: 0.15
+  leave_probability: 0.55
+  initial_probability: 0.2142857142857143
+reward:
+  step_cost: -1.0
+  goal_reward: 30.0
+  invalid_penalty: -2.0
+  red_light_penalty: -2.0
+  blocked_penalty: -1.0
+  distance_weight: 0.5
+  gamma: 0.95

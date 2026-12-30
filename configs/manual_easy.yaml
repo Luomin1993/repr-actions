@@ -1,0 +1,10 @@
+# Use this to check controls and reach the target without traffic interruptions.
+width: 7
+height: 6
+max_steps: 150
+traffic_lights:
+  enabled: false
+traffic_flow:
+  enter_probability: 0.0
+  leave_probability: 1.0
+  initial_probability: 0.0

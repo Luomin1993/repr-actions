@@ -1,0 +1,19 @@
+# End-to-end functional validation, not evidence for the paper's conclusions.
+profile: smoke
+seeds: [42, 43]
+methods: [agrp, q_learning, dqn, mcpg]
+latent_dims: [2, 3, 4, 7]
+horizons: [1, 3, 5, 7]
+ablations: true
+training:
+  interaction_steps: 600
+  warmup_steps: 100
+  batch_size: 32
+  replay_capacity: 3000
+  train_every: 2
+  evaluation_interval: 300
+  torch_threads: 1
+evaluation:
+  episodes: 8
+  scenario_seed: 1000042
+  diagnostic_episodes: 4
